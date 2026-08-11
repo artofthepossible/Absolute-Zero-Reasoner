@@ -9,7 +9,7 @@ liger-kernel
 numpy
 pandas
 peft
-pyarrow>=15.0.0
+pyarrow>=23.0.1
 pybind11
 pylatexenc
 ray[data,train,tune,serve]
